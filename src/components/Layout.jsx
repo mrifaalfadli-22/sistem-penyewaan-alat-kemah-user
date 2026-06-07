@@ -7,13 +7,11 @@ import {
   User,
   LogOut,
   Menu,
-  X,
   Bell,
   Tent,
   Clock,
   Mic,
   MicOff,
-  Sparkles,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import usersData from "../data/users.json";
